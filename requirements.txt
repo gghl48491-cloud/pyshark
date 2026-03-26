@@ -1,0 +1,14 @@
+# Wireshark Clone - Python Packet Analyzer
+# Dependencies for Linux
+
+# GUI Framework
+PyQt6>=6.4.0
+
+# Packet capture and parsing
+scapy>=2.5.0
+
+# Optional: For pcapng support
+# pyshark>=0.6
+
+# Additional utilities
+psutil>=5.9.0
